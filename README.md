@@ -329,6 +329,7 @@
 | [1822-sign-of-the-product-of-an-array](https://github.com/harshadakhalokar/LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1903-largest-odd-number-in-string](https://github.com/harshadakhalokar/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2235-add-two-integers](https://github.com/harshadakhalokar/LeetCode/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/harshadakhalokar/LeetCode/tree/master/2413-smallest-even-multiple) |
 | [2485-find-the-pivot-integer](https://github.com/harshadakhalokar/LeetCode/tree/master/2485-find-the-pivot-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/harshadakhalokar/LeetCode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/harshadakhalokar/LeetCode/tree/master/2600-k-items-with-the-maximum-sum) |
@@ -512,6 +513,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/harshadakhalokar/LeetCode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/harshadakhalokar/LeetCode/tree/master/0258-add-digits) |
+| [2413-smallest-even-multiple](https://github.com/harshadakhalokar/LeetCode/tree/master/2413-smallest-even-multiple) |
 ## Queue
 |  |
 | ------- |
