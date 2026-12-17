@@ -2,7 +2,6 @@ class Solution {
     public String truncateSentence(String s, int k) {
         String ans = "";
         int space = 0;
-        int words = 0;
         int i=0;
         while(space < k-1){
             if(s.charAt(i)==' '){
