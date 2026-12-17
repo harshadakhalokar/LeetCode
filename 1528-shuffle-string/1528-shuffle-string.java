@@ -1,14 +1,11 @@
 class Solution {
     public String restoreString(String s, int[] indices) {
-        HashMap<Integer,Character> map = new HashMap<>();
-        for(int i=0;i<indices.length;i++){
-            map.put(indices[i],s.charAt(i));
+        char[] ans= new char[s.length()];
+
+        for(int i=0;i<s.length();i++){
+            ans[indices[i]]=s.charAt(i);
         }
 
-        StringBuilder ans = new StringBuilder();
-        for(int i=0;i<indices.length;i++){
-            ans.append(map.get(i));
-        }
-        return ans.toString(); 
+        return new String(ans);
     }
 }
