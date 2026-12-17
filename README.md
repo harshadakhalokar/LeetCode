@@ -16,6 +16,7 @@
 | [0169-majority-element](https://github.com/harshadakhalokar/LeetCode/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/harshadakhalokar/LeetCode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/harshadakhalokar/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/harshadakhalokar/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/harshadakhalokar/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/harshadakhalokar/LeetCode/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/harshadakhalokar/LeetCode/tree/master/0283-move-zeroes) |
@@ -217,6 +218,7 @@
 | [0169-majority-element](https://github.com/harshadakhalokar/LeetCode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/harshadakhalokar/LeetCode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/harshadakhalokar/LeetCode/tree/master/0205-isomorphic-strings) |
+| [0217-contains-duplicate](https://github.com/harshadakhalokar/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/harshadakhalokar/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/harshadakhalokar/LeetCode/tree/master/0229-majority-element-ii) |
 | [0264-ugly-number-ii](https://github.com/harshadakhalokar/LeetCode/tree/master/0264-ugly-number-ii) |
@@ -261,6 +263,7 @@
 | [0164-maximum-gap](https://github.com/harshadakhalokar/LeetCode/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/harshadakhalokar/LeetCode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/harshadakhalokar/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/harshadakhalokar/LeetCode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/harshadakhalokar/LeetCode/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/harshadakhalokar/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/harshadakhalokar/LeetCode/tree/master/0349-intersection-of-two-arrays) |
