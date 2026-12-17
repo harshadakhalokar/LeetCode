@@ -5,10 +5,10 @@ class Solution {
             map.put(indices[i],s.charAt(i));
         }
 
-        String ans = "";
+        StringBuilder ans = new StringBuilder();
         for(int i=0;i<indices.length;i++){
-            ans=ans+map.get(i);
+            ans.append(map.get(i));
         }
-        return ans; 
+        return ans.toString(); 
     }
 }
