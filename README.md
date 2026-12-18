@@ -284,6 +284,7 @@
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/harshadakhalokar/LeetCode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/harshadakhalokar/LeetCode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/harshadakhalokar/LeetCode/tree/master/1619-mean-of-array-after-removing-some-elements) |
+| [1859-sorting-the-sentence](https://github.com/harshadakhalokar/LeetCode/tree/master/1859-sorting-the-sentence) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/harshadakhalokar/LeetCode/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/harshadakhalokar/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshadakhalokar/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -415,6 +416,7 @@
 | [1704-determine-if-string-halves-are-alike](https://github.com/harshadakhalokar/LeetCode/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1768-merge-strings-alternately](https://github.com/harshadakhalokar/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [1816-truncate-sentence](https://github.com/harshadakhalokar/LeetCode/tree/master/1816-truncate-sentence) |
+| [1859-sorting-the-sentence](https://github.com/harshadakhalokar/LeetCode/tree/master/1859-sorting-the-sentence) |
 | [1903-largest-odd-number-in-string](https://github.com/harshadakhalokar/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/harshadakhalokar/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/harshadakhalokar/LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -545,6 +547,7 @@
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/harshadakhalokar/LeetCode/tree/master/1122-relative-sort-array) |
+| [1859-sorting-the-sentence](https://github.com/harshadakhalokar/LeetCode/tree/master/1859-sorting-the-sentence) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
