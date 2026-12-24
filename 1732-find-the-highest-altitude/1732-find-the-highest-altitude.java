@@ -7,8 +7,12 @@ class Solution {
             alt[i]=alt[i-1]+gain[i-1];
         }
 
-        Arrays.sort(alt);
-
-        return alt[alt.length-1];
+        int max=0;
+        for(int i=0;i<alt.length;i++){
+            if(max<alt[i]){
+                max=alt[i];
+            }
+        }
+        return max;
     }
 }
