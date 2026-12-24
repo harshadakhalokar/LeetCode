@@ -75,6 +75,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/harshadakhalokar/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/harshadakhalokar/LeetCode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/harshadakhalokar/LeetCode/tree/master/1672-richest-customer-wealth) |
+| [1720-decode-xored-array](https://github.com/harshadakhalokar/LeetCode/tree/master/1720-decode-xored-array) |
 | [1748-sum-of-unique-elements](https://github.com/harshadakhalokar/LeetCode/tree/master/1748-sum-of-unique-elements) |
 | [1773-count-items-matching-a-rule](https://github.com/harshadakhalokar/LeetCode/tree/master/1773-count-items-matching-a-rule) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/harshadakhalokar/LeetCode/tree/master/1800-maximum-ascending-subarray-sum) |
@@ -534,6 +535,7 @@
 | [0318-maximum-product-of-word-lengths](https://github.com/harshadakhalokar/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0389-find-the-difference](https://github.com/harshadakhalokar/LeetCode/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/harshadakhalokar/LeetCode/tree/master/0645-set-mismatch) |
+| [1720-decode-xored-array](https://github.com/harshadakhalokar/LeetCode/tree/master/1720-decode-xored-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/harshadakhalokar/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/harshadakhalokar/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 ## Greedy
